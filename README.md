@@ -8,7 +8,6 @@ This is a beginner-friendly project intended to demonstrate clean Android fundam
 
 ## App Preview
 
-> The images below are UI design previews that represent the app's screens. Once you build and run the project, you can replace them with real emulator/device screenshots.
 
 | Current weather | Loading | Error & retry |
 | :---: | :---: | :---: |
@@ -105,8 +104,6 @@ Open `gradle.properties` in the project root and set:
 WEATHER_API_KEY=your_api_key_here
 ```
 
-> The key is injected at build time via `BuildConfig.WEATHER_API_KEY`, so it is not hard-coded in source files. For a real secret, prefer your global `~/.gradle/gradle.properties` so it never gets committed.
-
 ### 4. Build & run
 - Open the project in Android Studio, let Gradle sync, then **Run ▶**, **or**
 - From the command line:
@@ -138,5 +135,3 @@ WEATHER_API_KEY=your_api_key_here
 
 ---
 
-## License
-This project is provided for educational and portfolio purposes.
