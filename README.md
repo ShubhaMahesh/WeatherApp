@@ -6,15 +6,6 @@ This is a beginner-friendly project intended to demonstrate clean Android fundam
 
 ---
 
-## App Preview
-
-
-| Current weather | Loading | Error & retry |
-| :---: | :---: | :---: |
-| ![Home screen](screenshots/home_screen.png) | ![Loading state](screenshots/loading_state.png) | ![Error state](screenshots/error_state.png) |
-
----
-
 ## Features
 
 - 📍 **Weather by location** – fetches real-time weather for the device's current location using `FusedLocationProviderClient`.
