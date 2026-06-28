@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Weather App</string>
+    <string name="title">My Weather</string>
+    <string name="search_hint">Enter a city name</string>
+    <string name="search">Search</string>
+    <string name="use_my_location">Use my location</string>
+    <string name="retry">Retry</string>
+    <string name="loading">Loading weather…</string>
+    <string name="feels_like">Feels like %1$s</string>
+    <string name="humidity">Humidity</string>
+    <string name="wind">Wind</string>
+    <string name="pressure">Pressure</string>
+    <string name="permission_rationale">Location permission is needed to show weather for where you are. You can also search for a city instead.</string>
+    <string name="error_no_internet">No internet connection. Please check your network and try again.</string>
+    <string name="error_city_not_found">City not found. Please check the spelling and try again.</string>
+    <string name="error_invalid_key">API key missing or invalid. Add your OpenWeatherMap key in gradle.properties.</string>
+    <string name="error_generic">Something went wrong. Please try again.</string>
+    <string name="empty_prompt">Search for a city or tap \u201cUse my location\u201d to see the weather.</string>
+</resources>
